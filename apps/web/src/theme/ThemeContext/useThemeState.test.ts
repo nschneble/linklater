@@ -64,11 +64,13 @@ beforeEach(() => {
   document.documentElement.dataset.theme = 'scanner-darkly';
   document.documentElement.dataset.mode = 'dark';
   document.documentElement.removeAttribute('style');
+  stubSystemColorScheme('dark');
 });
 
 afterEach(() => {
   delete document.documentElement.dataset.cvd;
   delete document.documentElement.dataset.dyslexicFont;
+  restoreSystemColorScheme();
 });
 
 describe('initial state', () => {
@@ -280,7 +282,7 @@ describe('applyServerTheme', () => {
 });
 
 describe('applyServerMode', () => {
-  // stored light vs the dark matchMedia fallback: a choice, not the system
+  // stored light vs a dark system: a choice, not the system
   it('does not update when a local mode change was made recently', () => {
     window.localStorage.setItem(MODE_STORAGE_KEY, 'light');
     const { result } = renderHook(() => useThemeState());
