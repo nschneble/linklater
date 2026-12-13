@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "captureSchema": 1,
   "tuffgalVersion": "0.3.2-alpha.1",
-  "playwrightVersion": "1.63.0",
+  "playwrightVersion": "1.65.2",
   "browser": "chromium",
   "browserVersion": "159.0.8154.6",
   "platform": "linux",
