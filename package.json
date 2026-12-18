@@ -36,17 +36,17 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.30",
+    "@swc/core": "^1.16.31",
     "@types/pg": "^8.21.0",
     "bcryptjs": "^3.0.3",
     "concurrently": "^10.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "pg": "^8.23.1",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "squawk-cli": "^2.75.0",
     "tuffgal": "^0.3.2-alpha.1",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "overrides": {
     "@eslint/config-array": {
