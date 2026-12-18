@@ -33,7 +33,7 @@
     "@nestjs/jwt": "^12.0.5",
     "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.3.5",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.14",
     "@types/blueimp-md5": "^2.18.2",
