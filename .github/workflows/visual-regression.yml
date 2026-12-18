@@ -68,7 +68,7 @@ jobs:
           sudo mv mkcert /usr/local/bin/mkcert
           mkdir -p apps/api/certs
           mkcert -key-file apps/api/certs/localhost-key.pem -cert-file apps/api/certs/localhost.pem localhost
-      - uses: nschneble/tuffgal-action@2fc2ee8ad660ffde5fbc998edcdf19e48d6d4dd8 # v1.7.1
+      - uses: nschneble/tuffgal-action@37d71c6b5e28520755f494158f2862637cdca7ca # v1.7.2
         with:
           setup-script: tuffgal:setup
           fail-on-changed: true
