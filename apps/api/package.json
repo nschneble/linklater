@@ -52,7 +52,7 @@
     "passport-local": "^1.0.0",
     "pg": "^8.23.1",
     "pg-boss": "^12.41.0",
-    "prisma": "7.10.1",
+    "prisma": "8.0.0-rc.46",
     "qrcode": "^1.5.4",
     "reflect-metadata": "^0.2.2",
     "rss-parser": "^3.13.0",
